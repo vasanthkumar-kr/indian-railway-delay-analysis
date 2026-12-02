@@ -30,4 +30,3 @@ Project Objectives
 - Clean raw delay records and convert delay durations into minutes.
 - Compare average train delays across different seasons.
 - Identify the top 5 most delayed trains.
--
